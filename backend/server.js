@@ -342,6 +342,12 @@ app.get("/patient/latest-prescription/:uid", async (req, res) => {
 });
 
 // ================= SERVER =================
-server.listen(5000, () =>
-  console.log("🔥 Smart Queue backend + socket running on 5000")
-);
+// server.listen(5000, () =>
+//   console.log("🔥 Smart Queue backend + socket running on 5000")
+// );
+
+
+const PORT = process.env.PORT || 5000;
+server.listen(PORT, () => {
+  console.log(`🔥 Smart Queue backend + socket running on ${PORT}`);
+});
